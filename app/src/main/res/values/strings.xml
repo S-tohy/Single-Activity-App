@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SingleActivityApp</string>
+    <string name="google_det">Google, or Google, or Google, is an American multinational public company and technology company specializing in online advertising, search engine technology, cloud computing, computer software, quantum computing, e-commerce, consumer electronics, artificial intelligence, and email messaging via Gmail.</string>
+    <string name="google_address">Mountain View, CA 94043, USA.</string>
+    <string name="google_site"><u>google.com</u></string>
+
+</resources>

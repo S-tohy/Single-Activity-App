@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    >
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+
+    tools:context=".MainActivity">
+
+
+    <ImageView
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:alpha="0.2"
+        android:src="@drawable/android_logo"
+        />
+
+    <ImageView
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:id="@+id/google_logo"
+
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/google_logo"/>
+
+    <TextView
+        android:padding="15dp"
+        android:textSize="24sp"
+        android:textColor="#000"
+        app:layout_constraintTop_toBottomOf="@id/google_logo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        android:id="@+id/google_det"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/google_det"
+        />
+
+
+
+
+
+
+
+    <TextView
+        android:layout_marginTop="8dp"
+        android:drawablePadding="8dp"
+        android:textSize="24sp"
+        android:paddingStart="12dp"
+
+        android:textColor="#000"
+        android:drawableStart="@drawable/city"
+        app:layout_constraintTop_toBottomOf="@id/google_det"
+        android:id="@+id/google_address"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/google_address"
+
+        app:layout_constraintStart_toStartOf="parent"/>
+
+
+    <TextView
+        android:paddingStart="12dp"
+        android:layout_marginTop="8dp"
+        android:drawablePadding="8dp"
+        android:textSize="24sp"
+        android:textColor="#3F51B5"
+        android:drawableStart="@drawable/outline_android_wifi_3_bar_alert_24"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/google_address"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/google_site"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+    </ScrollView>

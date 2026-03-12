@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SingleActivityApp</string>
+    <string name="google_det"> مالقوش فى الورد عيب قالوا يا أحمر الخدين</string>
+    <string name="google_address">القاهرة ايوة </string>
+    <string name="google_site"><u>google.com</u></string>
+
+</resources>
